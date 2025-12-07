@@ -5,6 +5,7 @@
 	"dependencies": {
 		"@hookform/resolvers": "^5.2.0",
 		"@neondatabase/serverless": "^1.0.1",
+		"@openai/agents": "^0.3.4",
 		"@polar-sh/better-auth": "^1.0.7",
 		"@polar-sh/sdk": "^0.34.6",
 		"@radix-ui/react-dialog": "^1.1.14",
@@ -34,7 +35,7 @@
 		"sonner": "^2.0.6",
 		"tailwind-merge": "^3.3.1",
 		"tailwindcss-animate": "^1.0.7",
-		"zod": "^4.0.10"
+		"zod": "3"
 	},
 	"description": "Template for Next.js fullstack applications, my preferred framework for MVP'S.",
 	"devDependencies": {
